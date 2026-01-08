@@ -1,0 +1,19 @@
+{
+  "name": "handlebars-parcel-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "parcel index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.8",
+    "parcel-transformer-hbs": "^1.0.4"
+  }
+}
